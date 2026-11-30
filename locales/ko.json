@@ -380,6 +380,7 @@
   "error.characters.listChanged": "활성 캐릭터 목록이 바뀌었습니다. 다시 시도해 주십시오",
   "error.characters.notFound": "캐릭터 팩을 찾지 못했습니다",
   "error.characters.save": "활성 캐릭터를 저장하지 못했습니다",
+  "error.clipboard.unavailable": "클립보드를 쓸 수 없습니다",
   "error.diorama.capture": "캡처 파일을 저장하지 못했습니다",
   "error.diorama.map": "디오라마 맵을 읽지 못했습니다",
   "error.diorama.mapLast": "마지막 디오라마는 지울 수 없습니다",
