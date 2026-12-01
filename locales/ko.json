@@ -304,6 +304,7 @@
   "editor.required.idleFrames": "대기 애니메이션에 프레임을 넣어 주십시오",
   "editor.required.packName": "팩 이름을 적어 주십시오",
   "editor.saveFailed": "저장하지 못했습니다. {reason}",
+  "editor.settings.title": "에디터 설정",
   "editor.sheetLoadFailed": "{name}을(를) 불러오지 못했습니다. {reason}",
   "editor.sheetMerged": "같은 이름의 시트 {name}을(를) 새 그림으로 바꿨습니다",
   "editor.start.failures": "열 수 없는 프로젝트가 {count}개 있습니다.",
