@@ -126,6 +126,8 @@
   "editor.anim.addCustom": "커스텀 애니메이션 추가",
   "editor.anim.addDirections": "방향 추가",
   "editor.anim.addReserved": "예약 애니메이션 추가",
+  "editor.anim.bye": "작별",
+  "editor.anim.byeInfo": "앱을 끄려고 종료 버튼을 꾹 누르는 동안 반복해서 재생됩니다. 만들지 않으면 제자리에서 통통 뜁니다.",
   "editor.anim.click": "클릭",
   "editor.anim.clickInfo": "캐릭터를 가볍게 클릭하면 한 번 재생됩니다.",
   "editor.anim.drop": "놓임",
