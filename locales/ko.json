@@ -432,7 +432,6 @@
   "error.packCheck.duplicateId": "같은 팩 ID의 팩이 이미 있음 ({folder})",
   "error.packCheck.durations": "{at}.durationsMs: 길이가 frames와 다름",
   "error.packCheck.faces": "타일 {id}.faces: 오브젝트·장식만 둘 수 있고 벽·늘이는 띠와 함께 쓸 수 없으며, 프레임이 시트 안에 있어야 함",
-  "error.packCheck.format": "manifest.json: 지원하지 않는 format {format}",
   "error.packCheck.frameMs": "{at}: {min}~{max} 밖 ({value})",
   "error.packCheck.frameSize": "{at}: 프레임 크기는 1 이상",
   "error.packCheck.frameSize2": "{file}: 말풍선·정보창 그림 크기가 맞지 않음 ({width}×{height})",
