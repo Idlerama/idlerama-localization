@@ -584,6 +584,7 @@
   "sceneEditor.eraser": "지우개",
   "sceneEditor.frames": "애니메이션",
   "sceneEditor.grid": "격자",
+  "sceneEditor.hideOuterGrid": "칠한 칸 밖 격자 숨기기",
   "sceneEditor.info": "정보",
   "sceneEditor.layerDelete": "레이어 지우기",
   "sceneEditor.layerEmpty": "그림을 불러오면 레이어가 됩니다.",
