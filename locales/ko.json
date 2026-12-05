@@ -70,6 +70,7 @@
   "decorate.kind.object": "오브젝트",
   "decorate.kind.wall": "벽",
   "decorate.kind.wallDecoration": "벽 장식",
+  "decorate.kind.wallObject": "벽 오브젝트",
   "decorate.loadFailed": "캐릭터를 불러오지 못했습니다. {reason}",
   "decorate.map.cols": "가로",
   "decorate.map.colsUnit": "가로(칸)",
