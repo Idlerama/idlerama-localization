@@ -492,6 +492,7 @@
   "error.packCheck.missingField": "필수 항목 {field} 없음",
   "error.packCheck.move": "{at}.move: WALK와 커스텀 애니메이션에만 둘 수 있음",
   "error.packCheck.name": "{at}: 이름은 대문자 영문, 숫자, _만 쓰고 32자 이하",
+  "error.packCheck.newer": "manifest.json: 새 버전 앱에서 만든 팩입니다 (형식 {format}). 앱을 업데이트해 주십시오",
   "error.packCheck.noFile": "{file}: 파일 없음",
   "error.packCheck.noIdle": "animations: IDLE 없음",
   "error.packCheck.noLayers": "layers: 비어 있음",
