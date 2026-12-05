@@ -371,6 +371,7 @@
   "editor.tile.preview": "미리보기",
   "editor.tile.previewHint": "기준점을 끌거나 방향키로 옮깁니다. 휠로 확대하고 가운데·오른쪽 버튼으로 끌어 화면을 옮깁니다.",
   "editor.tile.room": "방 미리보기",
+  "editor.tile.selected": "타일 {count}개",
   "editor.tile.showDetail": "{name} 자세히 보기",
   "editor.tile.slope": "경사로 (오른쪽이 높음)",
   "editor.tile.stretch": "늘이는 띠",
