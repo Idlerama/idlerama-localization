@@ -270,6 +270,7 @@
   "editor.movePreview.diorama": "디오라마",
   "editor.movePreview.free": "자유 이동",
   "editor.movePreview.map": "맵",
+  "editor.movePreview.missingScene": "이 맵의 씬 팩을 읽지 못했습니다. 씬 팩을 다시 내보내 주세요.",
   "editor.movePreview.platformer": "플랫포머",
   "editor.movePreview.tile": "칸 이동",
   "editor.movePreview.title": "미리보기",
