@@ -233,6 +233,7 @@
   "editor.inspector.mirror": "{direction}에 뒤집어 복사",
   "editor.inspector.mixed": "여러 값",
   "editor.inspector.move": "이동",
+  "editor.inspector.moveSettings": "이동 설정",
   "editor.inspector.name": "이름",
   "editor.inspector.nameTaken": "이미 있는 이름입니다",
   "editor.inspector.noLimit": "제한 없음",
