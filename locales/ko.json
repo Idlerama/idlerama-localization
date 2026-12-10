@@ -162,7 +162,6 @@
   "editor.aseprite.includeAll": "모든 태그 가져오기",
   "editor.aseprite.includeTag": "{tag}: 애니메이션으로 가져오기",
   "editor.aseprite.new": "새로 만듦",
-  "editor.aseprite.noTags": "태그가 없어 시트만 넣었습니다",
   "editor.aseprite.preview": "첫 프레임",
   "editor.aseprite.replace": "덮어씀",
   "editor.aseprite.result": "결과",
