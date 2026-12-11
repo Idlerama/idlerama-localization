@@ -1,6 +1,6 @@
 # Idlerama localization
 
-[Idlerama](https://github.com/markab-j/idlerama-app) 앱에 보이는 문구를 모아 둔 저장소입니다. 앱은 이 저장소를 `packages/localization` 서브모듈로 받아 씁니다.
+Idlerama 앱에 보이는 문구를 모아 둔 저장소입니다. 앱은 이 저장소를 `packages/localization` 서브모듈로 받아 씁니다.
 
 지원 언어: 한국어(`ko`)
 
@@ -28,8 +28,8 @@ scripts/
 
 ## 앱에서 쓰는 방식
 
-- Svelte: `src/lib/i18n.ts`의 `t("키", { 자리: 값 })`. 없는 키는 `svelte-check`가 오류로 알립니다.
-- Rust: `src-tauri/src/i18n.rs`의 `t("키")`, `fill("키", &[("자리", &값)])`. 트레이 메뉴, 창 제목, 오류 문구에 씁니다. 없는 키는 `cargo test`가 잡습니다.
+- Svelte: `t("키", { 자리: 값 })`. 없는 키는 `svelte-check`가 오류로 알립니다.
+- Rust: `t("키")`, `fill("키", &[("자리", &값)])`. 트레이 메뉴, 창 제목, 오류 문구에 씁니다.
 
 두 쪽 모두 빌드할 때 `locales/ko.json`을 앱 안에 넣습니다. 실행 중에 파일을 읽지 않습니다.
 
