@@ -411,6 +411,8 @@
   "editor.tab.closeRight": "오른쪽 탭 닫기",
   "editor.tab.facingPack": "팩 설정 따름({dir})",
   "editor.tab.rename": "이름 바꾸기",
+  "editor.testPlay.respawn": "다시 등장",
+  "editor.testPlay.title": "미리보기",
   "editor.tile.animated": "애니메이션 타일",
   "editor.tile.autotile": "오토타일",
   "editor.tile.baseBlocked": "막힌 범위",
