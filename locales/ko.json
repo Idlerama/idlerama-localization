@@ -192,7 +192,7 @@
   "editor.bubble.motionBounce": "통통 튀기",
   "editor.bubble.motionFloat": "위아래 출렁임",
   "editor.bubble.motionNone": "없음",
-  "editor.bubble.positionHint": "끌거나 원하는 곳을 눌러 옮깁니다.",
+  "editor.bubble.positionHint": "끌어서 옮기고 휠로 확대합니다.",
   "editor.bubble.replay": "다시 재생",
   "editor.bubble.sampleText": "미리보기 문구",
   "editor.bubble.slice": "늘어날 영역(잘림선)",
