@@ -328,6 +328,7 @@
   "editor.inspector.noLimit": "제한 없음",
   "editor.inspector.notBehavior": "쓰지 않음",
   "editor.inspector.padding": "여백",
+  "editor.inspector.placement": "배치 속성",
   "editor.inspector.playback": "재생 방식",
   "editor.inspector.spacing": "간격",
   "editor.inspector.speed": "속도(px/초)",
