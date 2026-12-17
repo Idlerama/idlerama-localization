@@ -773,7 +773,6 @@
   "sceneEditor.confirmDeleteLayer": "{name} 레이어를 지우시겠습니까?",
   "sceneEditor.contiguous": "인접 영역만",
   "sceneEditor.depthBehind": "뒤",
-  "sceneEditor.depthEmpty": "마스크에는 픽셀이 하나 이상 있어야 합니다. 지우려면 목록에서 삭제하세요.",
   "sceneEditor.depthFront": "앞",
   "sceneEditor.depthLimit": "마스크의 편집 영역 또는 팩의 직사각형 수가 편집 한도를 넘습니다.",
   "sceneEditor.drop": "PNG, APNG, GIF, Aseprite 파일을 여기에 끌어다 놓으십시오",
