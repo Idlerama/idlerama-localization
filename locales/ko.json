@@ -145,6 +145,8 @@
   "decorate.weather.direction.sw": "남서쪽으로, {angle}도",
   "decorate.weather.direction.w": "서쪽으로, {angle}도",
   "decorate.weather.leaves": "낙엽",
+  "decorate.weather.petals": "꽃잎",
+  "decorate.weather.petalColor": "꽃잎 색",
   "decorate.weather.rain": "비",
   "decorate.weather.sand": "모래바람",
   "decorate.weather.snow": "눈",
