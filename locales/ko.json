@@ -179,7 +179,7 @@
   "editor.anim.click": "클릭",
   "editor.anim.clickInfo": "캐릭터를 가볍게 클릭하면 한 번 재생됩니다.",
   "editor.anim.clickerHit": "클리커 반응",
-  "editor.anim.clickerHitInfo": "클리커 형태에서 캐릭터를 클릭하면 한 번 재생됩니다.",
+  "editor.anim.clickerHitInfo": "클리커 형태에서 캐릭터를 클릭하면 한 번 재생되고, 꾹 누르는 동안에는 반복해서 재생됩니다.",
   "editor.anim.clickerIdle": "클리커 대기",
   "editor.anim.clickerIdleInfo": "클리커 형태로 가만히 있을 때 반복해서 재생됩니다. 만들지 않으면 대기 애니메이션을 재생합니다.",
   "editor.anim.drop": "놓임",
