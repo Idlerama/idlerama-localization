@@ -175,7 +175,6 @@
   "settings.general.doNotDisturb": "방해 금지 모드",
   "settings.general.doNotDisturbHint": "마우스 입력이 캐릭터를 지나 아래 창으로 갑니다",
   "settings.general.language": "언어",
-  "settings.general.languageRestart": "언어 변경은 앱과 에디터를 다시 시작하면 적용됩니다.",
   "settings.general.quickMenuHorizontal": "가로",
   "settings.general.quickMenuOrientation": "빠른 메뉴 방향",
   "settings.general.quickMenuVertical": "세로",
