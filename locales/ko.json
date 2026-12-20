@@ -1005,6 +1005,7 @@
   "stickerEditor.selected": "{count} 선택",
   "stickerEditor.solid": "단색",
   "stickerEditor.split": "나누기",
+  "stickerEditor.tabColor": "책갈피 색상",
   "stickerEditor.width": "두께",
   "tray.quit": "종료",
   "view.any": "모든 시점",
