@@ -1,0 +1,47 @@
+import { expect, test } from "bun:test";
+import { check } from "./check";
+
+function fixture(file: string, contents: string) {
+  const catalogs = new Map([
+    ["ko/common.json", '{"common.close":"닫기","common.directionCount":"{count}방향","error.packCheck.lights":"{count}개"}'],
+    ["ko/app.json", '{"tray.quit":"종료"}'],
+    ["ko/editor.json", '{"editor.save":"저장"}'],
+  ]);
+  catalogs.set(file, contents);
+  return check(catalogs);
+}
+
+test("부분 번역과 복수형은 원문 키 단위로 센다", () => {
+  const result = fixture("en/common.json", '{"common.directionCount_one":"{count} way","common.directionCount_other":"{count} ways"}');
+  expect(result.errors).toEqual([]);
+  expect(result.warnings).toEqual(["en: 미번역 키 4개"]);
+});
+
+test("지역 및 문자 코드가 있는 번역을 읽는다", () => {
+  for (const code of ["zh-CN", "zh-Hant-TW", "es-419", "ja"]) {
+    expect(fixture(`${code}/app.json`, '{"tray.quit":"Quit"}').errors).toEqual([]);
+  }
+});
+
+test.each([
+  ["en/app.json", '{"tray.quit":"Exit","tray.quit":"Quit"}', "중복 키"],
+  ["ko/app.json", '{"common.close":"닫기"}', "이미"],
+  ["en/editor.json", '{"tray.quit":"Quit"}', "app.json"],
+  ["en/app.json", '{"unknown.key":"Quit"}', "원문에 없는"],
+  ["en/app.json", '{"tray.quit":" "}', "유효한 문구"],
+  ["en/app.json", '{"tray.quit":false}', "유효한 문구"],
+  ["en/app.json", "{", "문법"],
+  ["en/app.json", "[]", "객체"],
+  ["en/common.json", '{"common.directionCount":"{count} {count}"}', "원문과 다릅니다"],
+  ["en/common.json", '{"common.directionCount":"{{count}}"}', "형식"],
+  ["en/common.json", '{"common.directionCount_one":"{count} way"}', "_other"],
+  ["en/common.json", '{"common.close_other":"Close"}', "복수형"],
+  ["en/common.json", '{"common.directionCount":"ways","common.close":"Close"}', "앞에"],
+  ["zh_cn/app.json", "{}", "언어 코드"],
+  ["en/common.json", '{"error.packCheck.lights_other":"{count} lights"}', "복수형"],
+  ["en/common.json", "{}", "문구가 없습니다"],
+  ["en/common.json/extra.json", "{}", "파일 이름"],
+  ["en/wrong.json", "{}", "파일 이름"],
+])("%s 번역 오류 검사 %s", (path, contents, expected) => {
+  expect(fixture(path, contents).errors.join("\n")).toContain(expected);
+});

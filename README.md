@@ -1,46 +1,62 @@
-# Idlerama localization
+# Idlerama 번역
 
-Idlerama 앱에 보이는 문구를 모아 둔 저장소입니다. 앱은 이 저장소를 `packages/localization` 서브모듈로 받아 씁니다.
+Idlerama 앱과 팩 에디터의 번역 원문을 관리합니다. 한국어(`ko`)가 모든 키의 기준입니다. 앱 저장소에서는 이 저장소를 `packages/localization` 서브모듈로 사용합니다.
 
-지원 언어: 한국어(`ko`)
+## 번역 파일 찾기
 
-## 파일 구조
+언어마다 `locales/<언어 코드>/` 폴더를 하나씩 둡니다. 한국어 원문에서 문구를 찾은 뒤 같은 파일 이름과 키로 번역하세요.
 
-```
-locales/
-  ko.json         원문(한국어). 모든 키의 기준
-  <언어>.json     번역. ko.json과 같은 키를 쓴다
-scripts/
-  check.ts        번역 파일 검사
-```
+| 한국어 원문 | 쓰는 곳 |
+| --- | --- |
+| [common.json](locales/ko/common.json) | 앱과 에디터 모두 |
+| [app.json](locales/ko/app.json) | 앱 전용 |
+| [editor.json](locales/ko/editor.json) | 에디터 전용 |
 
-언어 파일은 키와 문장만 있는 평평한 JSON입니다. 키가 원문과 번역을 잇습니다. 번역할 때는 `ko.json`(원문)과 내 언어 파일(번역)을 나란히 열고 같은 키의 값을 옮기면 됩니다.
+예를 들어 `editor.menu.zoomIn`은 앱에서도 쓰는 키라서 `common.json`에 있습니다. 키 이름만 보고 파일을 옮기지 마세요.
+
+## 내 컴퓨터에서 번역 바꾸기
+
+프로그램을 빌드하지 않고도 일부 문구만 바꿀 수 있습니다. 운영체제에 맞는 폴더를 만드세요.
+
+| 운영체제 | 사용자 번역 폴더 |
+| --- | --- |
+| Windows | `%APPDATA%\com.markab-j.idlerama\locales` |
+| macOS | `~/Library/Application Support/com.markab-j.idlerama/locales` |
+| Linux | `$XDG_DATA_HOME/com.markab-j.idlerama/locales` (기본값은 `~/.local/share/com.markab-j.idlerama/locales`) |
+
+한국어 트레이 메뉴의 종료 문구를 바꾸려면 이 폴더 아래에 `ko/app.json`을 UTF-8로 저장하세요.
 
 ```json
 {
-  "settings.general.alwaysOnTop": "항상 맨 위",
-  "error.packs.notFound": "팩을 찾지 못했습니다",
-  "editor.frames.count": "프레임 {count}"
+  "tray.quit": "앱 끝내기"
 }
 ```
 
-`{count}`처럼 중괄호로 감싼 자리에는 앱이 값을 채웁니다. 번역에서도 그대로 둡니다.
+새 언어를 추가할 때는 `en`(영어), `ja`(일본어), `zh-CN`(중국어 간체)처럼 언어 코드로 폴더를 만드세요. 예를 들어 `en/common.json`에 다음 내용을 넣으면 두 프로그램에서 사용할 수 있습니다.
 
-## 앱에서 쓰는 방식
+```json
+{
+  "common.close": "Close",
+  "common.directionCount_one": "{count} direction",
+  "common.directionCount_other": "{count} directions"
+}
+```
 
-- Svelte: `t("키", { 자리: 값 })`. 없는 키는 `svelte-check`가 오류로 알립니다.
-- Rust: `t("키")`, `fill("키", &[("자리", &값)])`. 트레이 메뉴, 창 제목, 오류 문구에 씁니다.
+사용자 파일 하나는 1 MiB 이하여야 합니다. JSON 문법이 잘못되면 해당 파일을 건너뜁니다. 알 수 없는 키, 빈 값, 자리표시자가 다른 항목은 무시합니다.
 
-두 쪽 모두 빌드할 때 `locales/ko.json`을 앱 안에 넣습니다. 실행 중에 파일을 읽지 않습니다.
+파일을 저장한 뒤 앱을 완전히 종료하고 다시 여세요. 새 언어라면 앱 설정에서 언어를 선택하고 앱과 에디터를 다시 시작하세요.
 
-## 검사
+선택한 언어의 사용자 번역이 가장 먼저 적용됩니다. 빠진 문구는 같은 언어의 내장 번역, 내장 영어, 한국어 원문 순으로 찾습니다. 한국어를 선택하면 사용자 번역 다음에 한국어 원문을 씁니다.
+
+기존 `locales/app.json`과 `locales/editor.json`은 한국어에서만 계속 읽습니다. 같은 키가 `locales/ko/`에도 있으면 새 파일이 우선합니다.
+
+## 번역 기여하기
+
+[참여 방법](CONTRIBUTING.md)에서 키 이름, 자리표시자, 복수형 규칙을 확인하세요. 이 저장소의 루트에서 다음 명령으로 번역 파일과 검사기를 각각 확인합니다.
 
 ```sh
 bun scripts/check.ts
+bun test ./scripts/check.bun.ts
 ```
 
-- JSON 문법, 키 가나다순, 빈 값
-- 번역 파일: `ko.json`에 없는 키, `{자리}`가 원문과 다른 값은 오류
-- 번역 파일에서 빠진 키는 경고만 합니다. 앱은 그 문구를 한국어로 보여 줍니다
-
-참여 방법은 [CONTRIBUTING.md](CONTRIBUTING.md)를 보십시오.
+잘못된 파일, 중복 키, 다른 파일에 들어간 키, 빈 값, 자리표시자 불일치는 오류입니다. 부분 번역도 사용할 수 있어 빠진 번역은 경고만 표시합니다. 앱 저장소의 `bun tools/check-rules.ts`는 코드에서 참조하는 키가 해당 제품에 포함되는지도 검사합니다.
