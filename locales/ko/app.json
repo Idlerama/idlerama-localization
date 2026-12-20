@@ -22,6 +22,7 @@
   "decorate.light.power": "밝기",
   "decorate.light.radius": "범위",
   "decorate.light.sunset": "노을",
+  "decorate.light.tooMany": "광원이 {count}개로 한도({max}개)를 넘겨 영향이 큰 {max}개만 켜집니다",
   "decorate.loadFailed": "캐릭터를 불러오지 못했습니다. {reason}",
   "decorate.map.cols": "가로",
   "decorate.map.colsUnit": "가로(칸)",
