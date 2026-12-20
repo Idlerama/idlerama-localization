@@ -282,6 +282,7 @@
   "error.settings.invalidScale": "배율은 1~{max}배입니다 ({scale})",
   "error.settings.notify": "설정 변경을 알리지 못했습니다",
   "error.settings.open": "설정을 열지 못했습니다",
+  "error.settings.precipitation": "비와 눈의 양은 5~100 사이여야 합니다",
   "error.settings.quickMenu": "빠른 메뉴 구성이 올바르지 않습니다",
   "error.settings.save": "설정을 저장하지 못했습니다",
   "error.settings.shortcutModifier": "Ctrl이나 Alt와 함께 눌러 주십시오",
