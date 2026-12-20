@@ -180,6 +180,7 @@
   "editor.normal.generate": "생성",
   "editor.normal.title": "노멀맵",
   "editor.normal.upload": "업로드",
+  "editor.openedAsCopy": "원본과 ID가 같아 새 ID를 부여해 사본으로 열었습니다",
   "editor.pack.addLink": "링크 추가",
   "editor.pack.facing": "스프라이트 방향",
   "editor.pack.facingAny": "상관없음",
