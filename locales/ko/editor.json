@@ -125,6 +125,8 @@
   "editor.inspector.sprite": "스프라이트",
   "editor.inspector.stay": "제자리",
   "editor.inspector.stepMs": "걸음 간격(ms)",
+  "editor.inspector.terrain": "지형으로 취급",
+  "editor.inspector.terrainHint": "낙엽 날씨에 지형처럼 단풍색으로 물듭니다.",
   "editor.inspector.title": "속성",
   "editor.inspector.tooManyFrames": "펼치면 {count}프레임이 되어 {max}프레임을 넘습니다. 내보내기에 실패합니다.",
   "editor.inspector.vertical": "세로",
