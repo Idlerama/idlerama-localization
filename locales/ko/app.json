@@ -66,6 +66,7 @@
   "decorate.place.blocked.same": "같은 물건이 이미 있습니다.",
   "decorate.place.blocked.size": "맵 타일 크기와 맞지 않습니다.",
   "decorate.place.blocked.spawn": "캐릭터가 설 수 없는 자리입니다.",
+  "decorate.place.blocked.surface": "밑면이 표면 밖으로 나갑니다.",
   "decorate.place.blocked.wall": "벽에만 걸 수 있습니다.",
   "decorate.place.blocked.wallSide": "이 방향의 벽에는 걸 수 없습니다.",
   "decorate.place.carry.click": "클릭으로 확정 · [Esc]로 취소",
