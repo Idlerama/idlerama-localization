@@ -184,6 +184,7 @@
   "error.packCheck.cells": "cells: 칠한 칸이 없거나 blocked·wall·water와 크기가 다름",
   "error.packCheck.characterGravity": "weight: {min}~{max} 사이여야 함 ({value})",
   "error.packCheck.columns": "{at}.columns: 1~frames 밖 ({value})",
+  "error.packCheck.contact": "타일 {id}.contact: 늘이는 띠가 있는 벽만 둘 수 있고, 0~{max} 사이여야 함",
   "error.packCheck.direction": "{at}: directions {directions}에서 쓸 수 없는 방향",
   "error.packCheck.directions": "directions: 0, 2, 4, 8 중 하나여야 함 ({value})",
   "error.packCheck.duplicateId": "같은 팩 ID의 팩이 이미 있음 ({folder})",
