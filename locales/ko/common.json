@@ -13,7 +13,7 @@
   "common.characterPacks": "캐릭터 팩",
   "common.close": "닫기",
   "common.delete": "지우기",
-  "common.deleteConfirm": "삭제 확인",
+  "common.deleteConfirm": "지우기 확인",
   "common.description": "설명",
   "common.directionCount": "{count}방향",
   "common.directionDiagonal": "대각 4방향",
@@ -366,7 +366,7 @@
   "window.sceneEditor": "씬 에디터",
   "window.settings": "설정",
   "window.stickerBook": "스티커북",
-  "window.stickerEditor": "스티커 편집기",
+  "window.stickerEditor": "스티커 에디터",
   "window.tileEditor": "타일 에디터",
   "window.updateNotes": "업데이트 노트"
 }
