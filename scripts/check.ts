@@ -32,10 +32,7 @@ export function check(catalogs: Map<string, string>) {
       if (seen.has(key)) errors.push(`${path}: 중복 키 ${key}`);
       seen.add(key);
     }
-    let previous = "";
     for (const [key, text] of Object.entries(json)) {
-      if (previous > key) errors.push(`${path}: ${key}는 ${previous}보다 앞에 둡니다`);
-      previous = key;
       if (typeof text !== "string" || !text.trim() || text.includes("\0")) {
         errors.push(`${path}: ${key}에 유효한 문구가 필요합니다`);
       } else if (/[{}]/.test(text.replace(/\{\w+\}/g, ""))) {

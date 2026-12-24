@@ -1,5 +1,6 @@
 import { expect, test } from "bun:test";
 import { check } from "./check";
+import { sortJson } from "./sort";
 
 function fixture(file: string, contents: string) {
   const catalogs = new Map([
@@ -36,7 +37,6 @@ test.each([
   ["en/common.json", '{"common.directionCount":"{{count}}"}', "형식"],
   ["en/common.json", '{"common.directionCount_one":"{count} way"}', "_other"],
   ["en/common.json", '{"common.close_other":"Close"}', "복수형"],
-  ["en/common.json", '{"common.directionCount":"ways","common.close":"Close"}', "앞에"],
   ["zh_cn/app.json", "{}", "언어 코드"],
   ["en/common.json", '{"error.packCheck.lights_other":"{count} lights"}', "복수형"],
   ["en/common.json", "{}", "문구가 없습니다"],
@@ -44,4 +44,9 @@ test.each([
   ["en/wrong.json", "{}", "파일 이름"],
 ])("%s 번역 오류 검사 %s", (path, contents, expected) => {
   expect(fixture(path, contents).errors.join("\n")).toContain(expected);
+});
+
+test("키를 알파벳순으로 정렬하고 중복 키가 있으면 건너뛴다", () => {
+  expect(sortJson('{"b":"2","a":"1"}')).toBe('{\n  "a": "1",\n  "b": "2"\n}\n');
+  expect(sortJson('{"a":"1","a":"2"}')).toBeNull();
 });

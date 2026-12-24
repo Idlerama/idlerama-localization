@@ -1,0 +1,36 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref || '' }}
+
+      - uses: oven-sh/setup-bun@v2
+
+      - name: Sort locale keys
+        if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          bun scripts/sort.ts
+          if [ -n "$(git status --porcelain locales)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add locales
+            git commit -m "chore: 번역 키 정렬 [skip ci]"
+            git push
+          fi
+
+      - name: Check translations
+        run: |
+          bun scripts/check.ts
+          bun test ./scripts/check.bun.ts
