@@ -271,8 +271,5 @@
   "settings.typing.inputMonitoringBody": "키를 눌렀다는 사실만 감지하며, 입력한 내용은 기록하거나 저장하지 않습니다. 이어서 macOS가 권한을 요청합니다.",
   "settings.typing.inputMonitoringTitle": "타이핑 펫이 키 입력에 반응하려면 macOS 입력 모니터링 권한이 필요합니다.",
   "sticker.loading": "스티커를 불러오는 중",
-  "tray.quit": "종료",
-  "window.dioramaRenderer": "디오라마 렌더링",
-  "window.roamRenderer": "산책 렌더링",
-  "window.stickerLayer": "스티커 레이어"
+  "tray.quit": "종료"
 }
