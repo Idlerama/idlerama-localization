@@ -214,6 +214,7 @@
   "packs.replaceText": "‘{name}’ 팩이 이미 있습니다. ‘{file}’ 파일로 교체할까요?",
   "packs.replaceTitle": "팩 교체",
   "packs.saveFailed": "저장하지 못했습니다. 저장된 값은 {value}입니다. {reason}",
+  "packs.scale": "캐릭터 크기",
   "packs.search": "이름이나 제작자로 찾기",
   "packs.searchClear": "검색 지우기",
   "packs.searchEmpty": "검색에 맞는 팩이 없습니다.",
