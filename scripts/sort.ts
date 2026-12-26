@@ -1,19 +1,9 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-
-function hasDuplicateKeys(raw: string) {
-  const seen = new Set<string>();
-  for (const [, token, colon] of raw.matchAll(/("(?:[^"\\]|\\.)*")\s*(:)?/g)) {
-    if (!colon) continue;
-    const key = JSON.parse(token);
-    if (seen.has(key)) return true;
-    seen.add(key);
-  }
-  return false;
-}
+import { duplicateKeys } from "./check";
 
 export function sortJson(raw: string): string | null {
-  if (hasDuplicateKeys(raw)) return null;
+  if (!duplicateKeys(raw).next().done) return null;
   let json: unknown;
   try {
     json = JSON.parse(raw);
@@ -23,7 +13,7 @@ export function sortJson(raw: string): string | null {
   if (!json || typeof json !== "object" || Array.isArray(json)) return null;
 
   const sorted: Record<string, unknown> = {};
-  for (const key of Object.keys(json).sort((a, b) => (a < b ? -1 : a > b ? 1 : 0))) {
+  for (const key of Object.keys(json).sort()) {
     sorted[key] = (json as Record<string, unknown>)[key];
   }
   return `${JSON.stringify(sorted, null, 2)}\n`;

@@ -6,6 +6,17 @@ const language = /^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-[A-Z]{2}|-\d{3})?$/;
 const plural = /_(zero|one|two|few|many|other)$/;
 const slots = (text: string) => [...text.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort().join(",");
 
+// JSON.parse가 덮어쓴 중복 키도 원문에서 찾는다.
+export function* duplicateKeys(raw: string) {
+  const seen = new Set<string>();
+  for (const [, token, colon] of raw.matchAll(/("(?:[^"\\]|\\.)*")\s*(:)?/g)) {
+    if (!colon) continue;
+    const key = JSON.parse(token);
+    if (seen.has(key)) yield key;
+    seen.add(key);
+  }
+}
+
 export function check(catalogs: Map<string, string>) {
   const errors: string[] = [];
   const warnings: string[] = [];
@@ -24,14 +35,7 @@ export function check(catalogs: Map<string, string>) {
       errors.push(`${path}: 키와 문구를 담은 객체가 필요합니다`);
       return entries;
     }
-    // JSON.parse가 덮어쓴 중복 키도 원문에서 찾는다.
-    const seen = new Set<string>();
-    for (const [, token, colon] of raw.matchAll(/("(?:[^"\\]|\\.)*")\s*(:)?/g)) {
-      if (!colon) continue;
-      const key = JSON.parse(token);
-      if (seen.has(key)) errors.push(`${path}: 중복 키 ${key}`);
-      seen.add(key);
-    }
+    for (const key of duplicateKeys(raw)) errors.push(`${path}: 중복 키 ${key}`);
     for (const [key, text] of Object.entries(json)) {
       if (typeof text !== "string" || !text.trim() || text.includes("\0")) {
         errors.push(`${path}: ${key}에 유효한 문구가 필요합니다`);
