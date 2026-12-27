@@ -270,6 +270,7 @@
   "error.packCheck.unsupported": "지원하지 않는 버전의 팩입니다.",
   "error.packCheck.voice": "lines.{name}: 음성 파일이 없거나 WAV·OGG·MP3가 아님 ({file})",
   "error.packCheck.wall": "타일 {id}.wall: 오브젝트만 둘 수 있음",
+  "error.packCheck.wallMiddle": "타일 {id}.middle: 늘이는 띠가 있는 벽만 둘 수 있고, 방향마다 끝 그림과 크기와 프레임 수가 같아야 함",
   "error.packCheck.weight": "{at}.weight: IDLE과 예약 애니메이션은 가중치를 갖지 않음",
   "error.packs.dir": "팩 폴더를 찾지 못했습니다",
   "error.packs.import": "팩을 가져오지 못했습니다",
