@@ -18,10 +18,16 @@ jobs:
 
       - uses: oven-sh/setup-bun@v2
 
+      - name: Check translations
+        run: |
+          bun scripts/check.ts
+          bun test ./scripts/check.bun.ts
+
       - name: Sort locale keys
         if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
         run: |
           bun scripts/sort.ts
+          bun scripts/check.ts
           if [ -n "$(git status --porcelain locales)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -29,8 +35,3 @@ jobs:
             git commit -m "chore: 번역 키 정렬 [skip ci]"
             git push
           fi
-
-      - name: Check translations
-        run: |
-          bun scripts/check.ts
-          bun test ./scripts/check.bun.ts
