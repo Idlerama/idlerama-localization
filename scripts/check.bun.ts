@@ -50,3 +50,13 @@ test("키를 알파벳순으로 정렬하고 중복 키가 있으면 건너뛴�
   expect(sortJson('{"b":"2","a":"1"}')).toBe('{\n  "a": "1",\n  "b": "2"\n}\n');
   expect(sortJson('{"a":"1","a":"2"}')).toBeNull();
 });
+
+test("정렬해도 __proto__ 키를 보존해 검사에서 거부한다", () => {
+  const sorted = sortJson('{"tray.quit":"종료","__proto__":"x"}');
+  expect(sorted).toBe('{\n  "__proto__": "x",\n  "tray.quit": "종료"\n}\n');
+  expect(fixture("ko/app.json", sorted ?? "").errors).toEqual(["ko/app.json: 잘못된 키 __proto__"]);
+});
+
+test.each(["{", '{"\\q":"1"}', "[]", "null"])("정렬할 수 없는 JSON은 null을 반환한다: %s", (raw) => {
+  expect(sortJson(raw)).toBeNull();
+});
