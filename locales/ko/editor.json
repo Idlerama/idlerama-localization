@@ -296,7 +296,7 @@
   "editor.rig.look.react": "클릭",
   "editor.rig.noLook": "{name}: 쓰는 때가 없는 표정이라 넣지 않았습니다. 쓰려면 왼쪽 표정 칸 위에 놓으십시오",
   "editor.rig.noOwner": "{name}: {part} 그림을 먼저 넣으십시오",
-  "editor.rig.order": "겹치는 순서",
+  "editor.rig.order": "레이어",
   "editor.rig.ornament": "장식",
   "editor.rig.parts": "파츠",
   "editor.rig.pivot": "회전축",
