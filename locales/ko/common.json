@@ -248,6 +248,7 @@
   "error.packCheck.regionOutside": "{at}: 영역이 {file}({width}×{height}) 밖으로 나감",
   "error.packCheck.regionsEmpty": "{at}.regions: 비어 있음",
   "error.packCheck.rigImage": "{file}: 크기가 {width}×{height}와 다르거나 한 변이 1~{max}px을 벗어남",
+  "error.packCheck.rigPartName": "rig.parts: 파츠 이름은 {max}자까지 쓰고 줄바꿈 같은 제어 문자는 쓸 수 없음",
   "error.packCheck.rigParts": "rig.parts: 머리와 몸은 하나씩 있어야 하고 파츠는 {max}개까지임 (현재 {value}개)",
   "error.packCheck.rigPlace": "{file}: 위치나 흔들림 각도가 범위를 벗어남",
   "error.packCheck.rigPress": "rig.press: 눌리는 거리가 -{max}~{max}를 벗어남",
