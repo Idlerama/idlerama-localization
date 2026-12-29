@@ -202,6 +202,7 @@
   "editor.movePreview.unnamedMap": "이름 없는 맵",
   "editor.newProject.directionPreset": "방향 프리셋",
   "editor.newProject.packType": "팩 타입",
+  "editor.newProject.pluginOff": "본체에서 이 프로젝트에 필요한 플러그인을 다시 켜 주세요.",
   "editor.newProject.start": "프로젝트 시작",
   "editor.normal.clear": "지우기",
   "editor.normal.generate": "생성",
