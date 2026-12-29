@@ -363,7 +363,6 @@
   "settings.timer.mode": "방식",
   "settings.timer.pomodoro": "뽀모도로",
   "settings.timer.react": "끝나면 클리커 반응",
-  "settings.timer.seconds": "초 표시",
   "settings.timer.shortBreak": "짧은 휴식",
   "settings.timer.tab": "타이머",
   "settings.typing.inputMonitoringBody": "키를 눌렀다는 사실만 감지하며, 입력한 내용은 기록하거나 저장하지 않습니다. 이어서 macOS가 권한을 요청합니다.",
