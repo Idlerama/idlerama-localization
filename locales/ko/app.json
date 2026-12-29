@@ -207,6 +207,8 @@
   "error.plugins.busy": "편집을 마치고 리모콘이나 배치 화면을 닫은 뒤 다시 시도해 주세요.",
   "error.plugins.disabled": "플러그인 창에서 해당 기능을 먼저 켜 주세요.",
   "error.plugins.duplicate": "플러그인이나 리모콘 항목의 ID가 중복되었습니다. ({id})",
+  "error.plugins.pack": "기본 팩({file})을 설치하지 못했습니다. 저장 공간과 팩 폴더 권한을 확인해 주세요.",
+  "error.plugins.start": "앱을 시작할 때 켜지 못했습니다. 다시 켜면 재시도합니다. {reason}",
   "error.sticker.db": "스티커 위치를 읽거나 저장하지 못했습니다.",
   "hold.quit": "꾹 눌러서 종료",
   "hold.resetAll": "꾹 오래 누르면 모든 설정을 초기화합니다",
