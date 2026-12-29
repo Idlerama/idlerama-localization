@@ -199,6 +199,7 @@
   "error.characters.line": "대사는 비울 수 없고 {max}자를 넘을 수 없습니다 ({line})",
   "error.characters.linesExport": "대사 파일을 내보내지 못했습니다",
   "error.characters.linesFile": "대사 파일을 읽지 못했습니다 ({reason})",
+  "error.characters.linesTooMany": "애니메이션마다 대사를 {max}개까지 추가할 수 있습니다 ({anim})",
   "error.characters.linkConflict": "캐릭터 목록이나 연결 정보가 바뀌었습니다. 연결 관리를 다시 열어 주세요.",
   "error.characters.listChanged": "활성 캐릭터 목록이 바뀌었습니다. 다시 시도해 주십시오",
   "error.characters.notFound": "캐릭터 팩을 찾지 못했습니다",
