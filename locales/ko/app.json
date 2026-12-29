@@ -287,7 +287,6 @@
   "part.ornament": "장식",
   "part.tail": "꼬리",
   "part.wing": "날개",
-  "plugins.activeCount": "사용 중 {active} / {total}",
   "plugins.capture.description": "디오라마와 캐릭터를 캡처하거나 녹화해요.",
   "plugins.capture.name": "녹화 및 캡처",
   "plugins.diorama.description": "픽셀 아트로 나만의 디오라마를 꾸며요.",
