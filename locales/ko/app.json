@@ -236,8 +236,6 @@
   "packs.lines.saveFailed": "대사를 저장하지 못했습니다. {reason}",
   "packs.lines.stop": "대사 {n} 멈추기",
   "packs.lines.title": "대사 관리",
-  "packs.lines.voiced": "음성 있음",
-  "packs.lines.voiceEdited": "원본 음성 있음 (고친 대사에서는 재생되지 않음)",
   "packs.loadFailed": "팩을 불러오지 못했습니다. {reason}",
   "packs.noAuthor": "제작자 정보 없음",
   "packs.noCharacters": "캐릭터 팩이 없습니다.",
