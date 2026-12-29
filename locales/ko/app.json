@@ -296,7 +296,7 @@
   "plugins.disableTogether": "함께 끄기",
   "plugins.disableTogetherMessage": "{name} 플러그인을 끄면 {others} 플러그인도 함께 꺼집니다.",
   "plugins.enableTogether": "함께 켜기",
-  "plugins.enableTogetherMessage": "{name} 플러그인을 사용하려면 {others} 플러그인도 켜야 합니다.",
+  "plugins.enableTogetherMessage": "{name} 플러그인을 켜면 {others} 플러그인도 함께 켜집니다.",
   "plugins.enabled": "사용",
   "plugins.name": "플러그인 이름",
   "plugins.pet.description": "키보드와 마우스 입력에 반응하는 펫을 표시합니다.",
