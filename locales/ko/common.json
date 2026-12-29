@@ -271,6 +271,7 @@
   "error.packCheck.tileOutside": "타일 {id}: 프레임이 {file} 밖으로 나감",
   "error.packCheck.tileRef": "타일 {id}",
   "error.packCheck.tileSize": "tile: 타일 크기가 올바르지 않음 ({w}×{h})",
+  "error.packCheck.timerSpots": "timerSpots: 타이머 위치가 0~{max}를 벗어남",
   "error.packCheck.unreadable": "{file}: 읽을 수 없음 ({reason})",
   "error.packCheck.unsupported": "지원하지 않는 버전의 팩입니다.",
   "error.packCheck.voice": "lines.{name}: 음성 파일이 없거나 WAV·OGG·MP3가 아님 ({file})",
