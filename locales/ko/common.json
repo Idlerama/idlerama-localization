@@ -303,6 +303,7 @@
   "error.settings.time": "시간 키는 1~8개, 시각은 00:00부터 23:59 사이여야 합니다.",
   "error.settings.timerCycle": "긴 휴식 주기는 {min}~{max}회여야 합니다 ({value})",
   "error.settings.timerMinutes": "타이머 시간은 {min}~{max}분이어야 합니다 ({value})",
+  "error.settings.timerVolume": "알람음 크기는 {min}~{max}이어야 합니다 ({value})",
   "error.settings.voiceVolume": "음성 크기는 0~100이어야 합니다 ({volume})",
   "error.settings.weatherSurface": "쌓이거나 젖은 정도는 0~100% 사이여야 합니다",
   "error.settings.wind": "바람 방향은 0~359도, 세기는 0~1 사이여야 합니다",
