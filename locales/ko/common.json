@@ -244,7 +244,7 @@
   "error.packCheck.objectCells": "타일 {id}.cells: 비었거나 겹치거나 anchor가 칸 밖",
   "error.packCheck.objectSize": "타일 {id}: 오브젝트는 size가 있어야 하고, size가 있으면 origin도 있어야 함",
   "error.packCheck.overlap": "{a}와 {b}의 영역이 겹침",
-  "error.packCheck.petArea": "petArea: IDLE 프레임({width}×{height}) 밖이거나 크기가 0",
+  "error.packCheck.petArea": "petArea: 대기 프레임({width}×{height}) 밖이거나 크기가 0",
   "error.packCheck.pointOutside": "{at} ({x}, {y})가 프레임({width}×{height}) 밖",
   "error.packCheck.portraitId": "portraits: 초상화 ID가 비었거나 겹침 ({id})",
   "error.packCheck.portraitSquare": "portraits: {file}이 정사각형이 아님 ({width}×{height})",
