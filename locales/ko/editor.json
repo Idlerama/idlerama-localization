@@ -599,8 +599,6 @@
   "editor.tikitaka.front": "앞에 그리기",
   "editor.tikitaka.loadFailed": "파트너를 불러오지 못했습니다. {reason}",
   "editor.tikitaka.loading": "파트너 불러오는 중",
-  "editor.tikitaka.modeEdit": "배치",
-  "editor.tikitaka.modePlay": "재생",
   "editor.tikitaka.moveDown": "뒤로 이동",
   "editor.tikitaka.moveMs": "이동(ms)",
   "editor.tikitaka.moveUp": "앞으로 이동",
