@@ -7,6 +7,8 @@
   "area.openFailed": "산책 영역을 열지 못했습니다: {reason}",
   "area.saveFailed": "저장 실패: {reason}",
   "area.saved": "저장됨",
+  "debug.bounds": "상호작용 영역",
+  "debug.state": "동작 정보",
   "debug.mode": "디버그 모드",
   "debug.replay": "대화 재생",
   "debug.replay.chat": "{name} · 대사 · {title}",
