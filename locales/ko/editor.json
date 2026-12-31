@@ -419,6 +419,7 @@
   "editor.rig.import": "파츠 가져오기",
   "editor.rig.kind": "종류",
   "editor.rig.left": "왼쪽 {part}",
+  "editor.rig.look.blink": "눈 깜빡임",
   "editor.rig.look.held": "들어 올림",
   "editor.rig.look.idle": "대기",
   "editor.rig.look.pet": "쓰다듬기",
