@@ -30,6 +30,7 @@
   "common.gravity": "중력(%)",
   "common.irreversible": "되돌릴 수 없습니다.",
   "common.maximize": "최대화",
+  "common.minimize": "최소화",
   "common.newProject": "새 프로젝트",
   "common.off": "꺼짐",
   "common.on": "켜짐",
