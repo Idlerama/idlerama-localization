@@ -44,6 +44,7 @@
   "common.saving": "저장 중",
   "common.spriteSheet": "스프라이트 시트",
   "common.textColor": "글자색",
+  "common.touchSpotNumber": "터치 스팟 {n}",
   "common.undo": "되돌리기",
   "common.unnamedPack": "이름 없는 팩",
   "common.unsaved": "저장 안 됨",
